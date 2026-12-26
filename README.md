@@ -1,4 +1,4 @@
-# Steadydown
+# <img src="icon.png" width="40" height="40" align="center" alt=""> Steadydown
 
 長い原稿を書くための、macOS 用の Markdown エディタです。書いたものは、ふつうの .md ファイルとして残ります。
 
