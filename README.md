@@ -1,5 +1,7 @@
 # <img src="icon.png" width="40" height="40" align="top" alt=""> Steadydown
 
+[English](README.en.md) | 日本語
+
 長い原稿を書くための macOS 向け Markdown エディタです。書いた内容は、そのまま普通の `.md` ファイルとして保存されます。
 
 ![書き方のサンプルを開いた画面](screenshot.png)
@@ -46,6 +48,8 @@ Apple の開発者登録をしていないため、初回の起動時に macOS �
 ## 使い方
 
 操作方法は、メニューの「ヘルプ → Steadydown の使い方」で確認できます。「ヘルプ → 書き方のサンプル」では、Markdown の書き方を実際に試せます。
+
+画面の言語は、設定（⌘,）で日本語と英語から選べます。
 
 ## アップデート
 
